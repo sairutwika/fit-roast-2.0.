@@ -1,0 +1,1 @@
+The public assets are in the public folder.
